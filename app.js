@@ -1,4 +1,4 @@
-// targetting the DOMs
+// targetting the DOMs 
 let get_started = document.querySelector('.get-started')
 let get_started_btn = document.querySelector('.get-started-btn');
 let form_container = document.querySelector('.form-container');
